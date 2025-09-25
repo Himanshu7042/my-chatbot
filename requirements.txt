@@ -1,0 +1,8 @@
+torch
+transformers
+sentence-transformers
+faiss-cpu
+gradio
+google-api-python-client
+oauth2client
+numpy
